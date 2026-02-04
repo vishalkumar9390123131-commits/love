@@ -1,0 +1,399 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2575.7">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Times; -webkit-text-stroke: #000000}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Times; -webkit-text-stroke: #000000; min-height: 14.0px}
+    span.s1 {font-kerning: none}
+  </style>
+</head>
+<body>
+<p class="p1"><span class="s1">&lt;!doctype html&gt;</span></p>
+<p class="p1"><span class="s1">&lt;html lang="en"&gt;</span></p>
+<p class="p1"><span class="s1">&lt;head&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;meta charset="utf-8" /&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;meta name="viewport" content="width=device-width,initial-scale=1" /&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;title&gt;Will you be my Valentine?&lt;/title&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;style&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>:root{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>--bg1:#ff5f9e;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>--bg2:#ffd1e6;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>--card:#ffffffcc;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>--shadow: 0 20px 60px rgba(0,0,0,.18);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>--yes:#22c55e;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>--yes2:#16a34a;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>--no:#ef4444;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>--no2:#dc2626;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>--text:#111827;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>*{ box-sizing:border-box; }</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>body{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>margin:0;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>height:100vh;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>overflow:hidden;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>color:var(--text);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>background:</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>radial-gradient(1200px 800px at 20% 10%, #fff2f8 0%, transparent 55%),</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>radial-gradient(900px 700px at 80% 30%, #ffe2f0 0%, transparent 55%),</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>linear-gradient(135deg, var(--bg1), var(--bg2));</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>body::before{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>content:"";</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>position:fixed; inset:0;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>background-image:</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>radial-gradient(#ffffff80 1px, transparent 2px),</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>radial-gradient(#ffffff60 1px, transparent 2px);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>background-size: 70px 70px, 110px 110px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>background-position: 0 0, 35px 20px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>opacity:.25;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>pointer-events:none;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>filter: blur(.2px);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.wrap{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>position:relative;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>height:100%;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>display:grid;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>place-items:center;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>padding:24px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>z-index:2;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.card{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>width:min(720px, 92vw);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>background:var(--card);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>border:1px solid #ffffffaa;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>backdrop-filter: blur(10px);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>border-radius:28px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>box-shadow: var(--shadow);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>padding: clamp(18px, 3vw, 34px);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>text-align:center;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>position:relative;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>overflow:hidden;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.badge{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>display:inline-flex;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>gap:10px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>align-items:center;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>padding:10px 14px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>border-radius:999px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>background:#ffffffb0;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>border:1px solid #ffffffd0;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>font-weight:900;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>letter-spacing:.2px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>margin-bottom:14px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.badge .dot{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>width:10px; height:10px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>background: #ff2e7a;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>border-radius:999px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>box-shadow:0 0 0 6px #ff2e7a22;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>h1{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>margin: 10px 0 6px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>font-size: clamp(28px, 4vw, 52px);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>line-height:1.05;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>letter-spacing:-.5px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>color:#111827;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>text-shadow: 0 1px 0 #ffffff80;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.sub{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>margin:0 0 18px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>font-size: clamp(14px, 2vw, 18px);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>opacity:.9;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.buttonsRow{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>margin-top: 18px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>display:flex;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>justify-content:center;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>align-items:center;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>gap:14px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>flex-wrap:wrap;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>button{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>border:0;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>cursor:pointer;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>font-weight:900;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>font-size: 18px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>padding: 14px 26px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>border-radius: 16px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>transition: transform .12s ease, filter .12s ease;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>box-shadow: 0 14px 30px rgba(0,0,0,.15);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>user-select:none;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>-webkit-tap-highlight-color: transparent;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>white-space: nowrap;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>button:active{ transform: scale(.98); }</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>#yesBtn{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>background: linear-gradient(180deg, var(--yes), var(--yes2));</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>color:white;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>#yesBtn:hover{ filter: brightness(1.05); }</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>#noBtn{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>background: linear-gradient(180deg, var(--no), var(--no2));</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>color:white;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>#noBtn:hover{ filter: brightness(1.05); }</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.message{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>margin-top:18px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>min-height: 34px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>font-size: clamp(16px, 2.2vw, 22px);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>font-weight:900;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.hint{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>margin-top: 10px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>font-size: 13px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>opacity:.75;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>/* floating heart balloons */</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.balloon{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>position:fixed;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>width: 42px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>height: 42px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>pointer-events:none;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>opacity: .92;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>filter: drop-shadow(0 12px 12px rgba(0,0,0,.18));</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>z-index:1;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.heart{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>position:absolute;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>width: 26px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>height: 26px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>left: 8px; top: 6px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>transform: rotate(-45deg);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>background: var(--c, #ff2e7a);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>border-radius: 6px 0 0 6px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.heart::before,</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.heart::after{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>content:"";</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>position:absolute;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>width: 26px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>height: 26px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>background: var(--c, #ff2e7a);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>border-radius:50%;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.heart::before{ top: -13px; left: 0; }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.heart::after{ top: 0; left: 13px; }</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.string{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>position:absolute;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>left: 21px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>top: 33px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>width:2px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>height: 34px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>background: rgba(255,255,255,.75);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>border-radius:999px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.shine{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>position:absolute;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>left: 15px; top: 11px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>width: 7px; height: 16px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>border-radius:999px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>background: rgba(255,255,255,.35);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>transform: rotate(20deg);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>canvas.confetti{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>position:fixed;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>inset:0;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>pointer-events:none;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>z-index:5;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>@media (prefers-reduced-motion: reduce){</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>.balloon{ display:none; }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>button{ transition:none; }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;/style&gt;</span></p>
+<p class="p1"><span class="s1">&lt;/head&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;body&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;div class="wrap"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;div class="card" id="card"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>&lt;div class="badge"&gt;&lt;span class="dot"&gt;&lt;/span&gt; Valentine Special&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>&lt;h1&gt;Will you be my Valentine? 💘&lt;/h1&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>&lt;p class="sub"&gt;Say yes and make my day ✨&lt;/p&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>&lt;div class="buttonsRow"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;button id="yesBtn"&gt;Yes 💖&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;button id="noBtn"&gt;No&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>&lt;div class="message" id="msg"&gt;&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>&lt;div class="hint" id="hint"&gt;Tap the red button… it keeps changing 😄&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;canvas class="confetti" id="confetti"&gt;&lt;/canvas&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;script&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>// Red button text cycle (replaces "No" on each touch/click)</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>const noCycle = [</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"Are you sure?",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"Really sure??",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"Bangaram??",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"Korukutha..!!!!",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>"Jaasthi kacche maadithni"</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>];</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>const yesBtn = document.getElementById("yesBtn");</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>const noBtn<span class="Apple-converted-space">  </span>= document.getElementById("noBtn");</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>const msg<span class="Apple-converted-space">    </span>= document.getElementById("msg");</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>const hint <span class="Apple-converted-space">  </span>= document.getElementById("hint");</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>let saidYes = false;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>let i = -1;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>function onRedTouch(e){</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>if (saidYes) return;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>i = (i + 1) % noCycle.length;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>noBtn.textContent = noCycle[i];</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>e.preventDefault?.();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>noBtn.addEventListener("click", onRedTouch);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>noBtn.addEventListener("touchstart", onRedTouch, {passive:false});</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>noBtn.addEventListener("pointerdown", onRedTouch);</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>// YES behavior (REMOVES red button)</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>yesBtn.addEventListener("click", () =&gt; {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>saidYes = true;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>msg.textContent = "I know u wil say yes. 💕🥳";</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>hint.textContent = "Yayyyyy! Happy Valentine’s 💘";</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>// ✅ remove/hide red button after YES</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>noBtn.style.display = "none";</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>burstConfetti();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>});</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>// --- Heart balloons floating around ---</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>const colors = ["#ff2e7a", "#ff4d6d", "#ff6fb1", "#ff3b8d", "#ff8ccf"];</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>const balloonCount = 12;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>const balloons = [];</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>function createBalloon(idx){</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>const b = document.createElement("div");</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>b.className = "balloon";</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>const c = colors[idx % colors.length];</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>b.innerHTML = `</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div class="heart" style="--c:${c}"&gt;&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div class="shine"&gt;&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div class="string"&gt;&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>`;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>document.body.appendChild(b);</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>const obj = {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>el: b,</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>x: Math.random() * window.innerWidth,</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>y: Math.random() * window.innerHeight,</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>vx: (Math.random()*0.7 + 0.15) * (Math.random() &lt; 0.5 ? -1 : 1),</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>vy: (Math.random()*0.6 + 0.2) * (Math.random() &lt; 0.5 ? -1 : 1),</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>wobble: Math.random()*Math.PI*2,</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>wobbleSpeed: Math.random()*0.02 + 0.01,</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>scale: Math.random()*0.55 + 0.7</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>};</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>b.style.transform = `translate(${obj.x}px, ${obj.y}px) scale(${obj.scale})`;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>balloons.push(obj);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>for(let k=0;k&lt;balloonCount;k++) createBalloon(k);</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>function animateBalloons(){</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>const w = window.innerWidth;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>const h = window.innerHeight;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>for(const b of balloons){</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>b.wobble += b.wobbleSpeed;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>b.x += b.vx + Math.sin(b.wobble)*0.35;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>b.y += b.vy + Math.cos(b.wobble)*0.25;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>if(b.x &lt; -20 || b.x &gt; w-20) b.vx *= -1;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>if(b.y &lt; -20 || b.y &gt; h-20) b.vy *= -1;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>b.el.style.transform = `translate(${b.x}px, ${b.y}px) scale(${b.scale})`;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>requestAnimationFrame(animateBalloons);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>animateBalloons();</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>// --- Confetti ---</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>const canvas = document.getElementById("confetti");</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>const ctx = canvas.getContext("2d");</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>let confetti = [];</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>function resizeConfetti(){</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>canvas.width = window.innerWidth * devicePixelRatio;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>canvas.height = window.innerHeight * devicePixelRatio;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>canvas.style.width = window.innerWidth + "px";</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>canvas.style.height = window.innerHeight + "px";</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>ctx.setTransform(devicePixelRatio,0,0,devicePixelRatio,0,0);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>resizeConfetti();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>window.addEventListener("resize", resizeConfetti);</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>function burstConfetti(){</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>confetti = [];</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>const pieces = 180;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>for(let n=0;n&lt;pieces;n++){</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>confetti.push({</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>x: window.innerWidth/2 + (Math.random()*120 - 60),</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>y: window.innerHeight/2 + (Math.random()*40 - 20),</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>vx: Math.random()*8 - 4,</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>vy: Math.random()*-10 - 4,</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>g: 0.22 + Math.random()*0.08,</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>s: 4 + Math.random()*4,</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>r: Math.random()*Math.PI,</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>vr: Math.random()*0.25 - 0.125,</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>c: colors[Math.floor(Math.random()*colors.length)]</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>});</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>requestAnimationFrame(drawConfetti);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>setTimeout(()=&gt;{ confetti = []; ctx.clearRect(0,0,window.innerWidth,window.innerHeight); }, 2500);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>function drawConfetti(){</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>ctx.clearRect(0,0,window.innerWidth,window.innerHeight);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>for(const p of confetti){</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>p.vy += p.g;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>p.x += p.vx;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>p.y += p.vy;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>p.r += p.vr;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>ctx.save();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>ctx.translate(p.x, p.y);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>ctx.rotate(p.r);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>ctx.fillStyle = p.c;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>ctx.fillRect(-p.s/2, -p.s/2, p.s, p.s*1.4);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>ctx.restore();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>if(confetti.length){</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>requestAnimationFrame(drawConfetti);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;/script&gt;</span></p>
+<p class="p1"><span class="s1">&lt;/body&gt;</span></p>
+<p class="p1"><span class="s1">&lt;/html&gt;</span></p>
+</body>
+</html>
